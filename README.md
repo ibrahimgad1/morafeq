@@ -1,5 +1,13 @@
 # 🏠 Morafeq — Student Housing Platform
 
+
+# Morafeq Demo video
+https://github.com/user-attachments/assets/d0ea759f-37ae-4516-976a-a040e5506c86
+
+
+
+
+
 > A complete student-housing ecosystem connecting property owners with students through AI-powered roommate matching, escrow payments, and real-time communication.
 
 ---
