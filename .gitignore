@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local tooling and generated files
+Backend/ngrok
+Backend/backend_tree.txt
+*.log
+.vite/
+
+# Dependencies and env
+node_modules/
+.env
+.env.*
+!.env.example
